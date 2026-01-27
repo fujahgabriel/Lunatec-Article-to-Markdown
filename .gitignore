@@ -1,3 +1,19 @@
-.phpunit.cache
+# Development dependencies and cache
+.phpunit.cache/
 vendor/
-*.lock
+composer.lock
+
+# IDE and system files
+.DS_Store
+.vscode/
+.idea/
+build/
+
+# Development-only folders (exclude from production releases)
+# When creating a release, ensure these are not included:
+# - vendor/phpunit/
+# - vendor/nikic/php-parser/
+# - vendor/sebastian/
+# - vendor/myclabs/deep-copy/
+# - vendor/phar-io/
+# - vendor/theseer/

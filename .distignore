@@ -1,0 +1,43 @@
+# Development files
+.git
+.gitignore
+.distignore
+composer.lock
+build-release.sh
+README.md
+phpunit.xml.dist
+.phpunit.cache/
+
+# Test files
+tests/
+phpunit.xml
+
+# Development vendor packages  
+vendor/phpunit/
+vendor/nikic/php-parser/
+vendor/sebastian/
+vendor/myclabs/deep-copy/
+vendor/phar-io/
+vendor/theseer/
+
+# Binary files not permitted in WordPress.org
+vendor/bin/
+vendor/*/bin/
+*.phar
+*.exe
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build files
+build/
+node_modules/
+dist/

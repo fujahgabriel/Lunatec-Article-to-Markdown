@@ -1,5 +1,5 @@
 === Lunatec Article to Markdown ===
-Contributors: fujahgabriel
+Contributors: lunatecsystemsltd
 Tags: markdown, rest api, content, ai, llm
 Requires at least: 6.2
 Tested up to: 6.9

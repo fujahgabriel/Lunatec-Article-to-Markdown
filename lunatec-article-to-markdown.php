@@ -5,7 +5,7 @@
  * Description: Exposes a clean Markdown version of WordPress posts for AI agents and LLMs.
  * Version:     1.0.0
  * Author:      Fujah Gabriel
- * Author URI:  https://github.com/fujahgabriel
+ * Author URI:  https://fujahgabriel.xyz
  * License:     GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: lunatec-article-to-markdown
